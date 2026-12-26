@@ -5,7 +5,7 @@ print("Key:", key)
 
 f = Fernet(key)
 
-message = input("WWhats your message : ")
+message = input("What's your message: ")
 b_message = message.encode()  # Message to be encrypted (must be bytes)
 
 # Encrypt the message
