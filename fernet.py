@@ -14,4 +14,4 @@ print("Encrypted:", encrypted_message)
 
 # Decrypt the message
 decrypted_message = f.decrypt(encrypted_message)
-print("Decrypted:", decrypted_message)
+print("Decrypted:", decrypted_message.decode())
